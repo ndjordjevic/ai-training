@@ -3,6 +3,7 @@
 # Usage: worknotes-push.sh "<message>"
 set -euo pipefail
 msg="${1:?usage: worknotes-push.sh \"<message>\"}"
+cd "$(git rev-parse --show-toplevel)"  # the links are at the repo root, even when run from a subfolder
 for link in .intent .plans .verify; do [ -L "$link" ] && break; done
 [ -L "$link" ] || { echo "no worknotes links here" >&2; exit 1; }
 folder=$(cd -P "$link" && cd .. && pwd)

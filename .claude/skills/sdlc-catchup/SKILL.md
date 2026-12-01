@@ -26,8 +26,9 @@ The first word is the ticket key. `since <date>` sets the start; otherwise it st
 
 ## 1. Where to start
 
-- **The catch-up note:** `.notes/<ticket key>-catchup.md` in the worknotes folder for this repo. Its top line holds the last check: the time, and the ids of the comments and attachments already read.
-- **No note yet:** start from the engineer's last comment on the ticket, or the merge of its PR, whichever is later. Say which.
+- **The catch-up note:** `.notes/<ticket key>-catchup.md` in the worknotes folder for this repo. Its top line holds the last check: the exact time with its timezone (for example `2026-03-04T09:15+11:00`, so the next run can search from it), and the ids of the comments and attachments already read.
+- **No note yet:** start from the engineer's last comment on the ticket, or the merge of its PR, whichever is later. If there is neither, start from when the ticket was created. Say which.
+- **Already in the notes:** on a first run, read the repo's notes for this ticket. List what they already cover under "Already known" in one line each, not under "New".
 - **`since <date>`:** use that, and say so.
 
 ## 2. What's new
@@ -63,6 +64,9 @@ TL;DR
 
 New
 - <source>: <what it says, in a line>
+
+Already known (first run only)
+- <note>: <what it already covers>
 
 Proposed changes
 1. <change>: <why, from which source>. <file:line>
