@@ -53,6 +53,8 @@ Before merge
 
 - Group files the way the code flows: wiring, logic, infrastructure, docs. No file-by-file lists, no code.
 - "Testing" says what the tests run against (for example, a fake server). Don't call them integration or end-to-end tests unless they are.
+- "Testing" names the commit each check ran on. If some checks ran on an earlier commit, say so; never write "every check passed" on a commit where only some ran.
+- When you offer the engineer a choice and they answer only "yes", ask which one. Don't pick the less accurate text.
 - Changes to code that belongs to another ticket or branch (for example, fixing its CI) get their own line, naming that ticket, so its owner knows.
 - "Before merge" holds real blockers only: open questions whose answer can change the code, missing test data, another PR that must merge first. A question asked only to confirm stays on the ticket, not here.
 - **No Risk or Rollback sections**, and nothing the template doesn't ask for.
